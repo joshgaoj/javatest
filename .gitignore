@@ -1,0 +1,29 @@
+# Maven
+target/
+.classpath
+.project
+.settings/
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.h2.db
+
+# Build
+build/
+dist/
+
+# Others
+node_modules/
+.env
+.gradle/
+*.log
